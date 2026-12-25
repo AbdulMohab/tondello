@@ -1,0 +1,30 @@
+{
+  "name": "tondello",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tondello: a full stack 3D pizza shop (example brand) with ordering, live order tracking and an admin page.",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "node scripts/run.mjs dev",
+    "build": "next build",
+    "start": "next start",
+    "preview": "node scripts/run.mjs preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "mongodb": "^7.10.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "mongodb-memory-server-core": "^12.1.0",
+    "typescript": "5.9"
+  }
+}
