@@ -35,13 +35,15 @@ The first run makes `.env.local` with an admin password inside it, and downloads
 
 **2. MongoDB Atlas.** Make a free cluster and a database user with a long password that has read and write access to the `tondello` database only. Under Network Access allow `0.0.0.0/0`, because these hosts have no fixed address. Copy the connection link (Connect, Drivers).
 
-**3. Hosting.** Vercel is made by the makers of Next.js, but its free plan is for non-commercial use, so a site used to win clients needs the paid Pro plan. Netlify allows commercial sites on its free plan. This project has been tested locally, not yet on either host. Import the GitHub repository. Before you deploy, add these environment variables:
+**3. Hosting.** Vercel is made by the makers of Next.js, but its free plan is for non-commercial use, so a site used to win clients needs the paid Pro plan. Netlify allows commercial sites on its free plan. The live copy runs on Netlify: https://tondello.netlify.app (tested 26 Dec 2026). A new Netlify project starts private: open Share settings and choose Public. Import the GitHub repository. Before you deploy, add these environment variables:
 
 | Name | Value |
 |---|---|
 | `MONGODB_URI` | the Atlas connection link with the user's password in it |
 | `ADMIN_PASSWORD` | a new password for the live `/admin`, at least 10 characters |
 | `SESSION_SECRET` | a new random text of 64 characters |
+
+The easiest way to add them on Netlify is Manage, Keys and secrets, Import .env. Then use Activity, Deploys, Trigger deploy, because new values only apply after a new deploy. Every push to `main` updates the live site.
 
 The menu fills itself in on the first visit.
 
